@@ -1,0 +1,54 @@
+.App {
+  background-color: rgb(6, 7, 7);
+  text-align: center;
+  color:red;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+h1{
+  color:blue;
+  font-size: 50px;
+  font-weight: bold;
+  text-align: center;
+
+}
+
+h2{
+  color:yellow;
+  font-size: 30px;
+  font-weight: bold;
+  text-align: center;
+
+}
+
+p{
+  color:green;
+  font-size: 20px;
+  font-weight: bold;
+  text-align: center;
+
+}
+.navlinks{
+  text-decoration: none;
+  color:rgb(234, 20, 20);
+  font-size: 20px;
+  font-weight: bold;
+  text-align: center;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  margin-left: 10px;
+  margin-right: 10px;
+  border: 10px;
+  
+  
+}
+
+.navlinks:hover{
+  color: chartreuse;
+  text-decoration: underline;
+  cursor: pointer;
+
+}
+
+
+
